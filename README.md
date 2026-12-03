@@ -1,2 +1,1 @@
-# BJK-OS
-A custom Android ROM based on LineageOS 22.1 for Redmi 5 (rosy). (Might add new versions later)
+if you want to be in my project type 'i want to be in your project' on my youtube comments and give your github username
